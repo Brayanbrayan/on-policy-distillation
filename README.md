@@ -2,7 +2,6 @@
 
 Empirical study comparing **on-policy distillation** (student samples, teacher scores every sampled token, per-token advantage `log p_teacher - log p_student` with zero discount) against **Supervised Fine-Tuning (SFT)** on teacher samples and **GRPO** at roughly ~1M tokens each on a single Colab TPU v5e chip (15.75 GiB) using Tunix (`0.1.7`) in JAX / Flax NNX.
 
-- **Write-up:** [Reproducing on-policy distillation on a single TPU chip](https://brayanbrayan.github.io/2026/11/26/on-policy-distillation-tpu.html)
 - **Checkpoints & logs:** [Hugging Face Hub (`BrayanNjoroge/qwen3-0.6b-on-policy-distillation-gsm8k`)](https://huggingface.co/BrayanNjoroge/qwen3-0.6b-on-policy-distillation-gsm8k)
 
 ## Setup & Results (GSM8K)
